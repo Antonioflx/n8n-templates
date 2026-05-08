@@ -1,0 +1,31 @@
+# Environment
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Claude AI memories / local project notes
+.claudememories/
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+out/
+build/
+.next/
+.turbo/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+postgres_data/
